@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How many people will ride tomorrow? Forecasting CTA bus ridership by route</title>
+<meta name="description" content="{og_desc}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How many people will ride tomorrow? Forecasting daily bus ridership by route">
+<meta property="og:description" content="{og_desc}">
+<meta property="og:image" content="{site}/output/{week}">
+<meta property="og:url" content="{site}/output/report.html">
+<meta name="author" content="Muhammad Owais">
+<style>
+  :root {{ --ink:#1f2933; --muted:#616e7c; --line:#e4e7eb; --accent:#c2410c; --bg:#ffffff; }}
+  body {{ margin:0; background:var(--bg); color:var(--ink); font:15px/1.6 Georgia, "Times New Roman", serif; }}
+  main {{ max-width:860px; margin:0 auto; padding:40px 16px 64px; }}
+  h1 {{ font-size:28px; line-height:1.25; margin:0 0 6px; }}
+  h2 {{ font:600 13px/1.4 Arial, sans-serif; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); margin:40px 0 10px; }}
+  .meta {{ color:var(--muted); font:13px/1.5 Arial, sans-serif; }}
+  p {{ margin:0 0 12px; }}
+  img {{ width:100%; height:auto; margin:8px 0 4px; }}
+  .note {{ color:var(--muted); font:12px/1.5 Arial, sans-serif; margin-bottom:8px; }}
+  .scroll {{ overflow-x:auto; }}
+  table.t {{ border-collapse:collapse; width:100%; font:13px/1.4 Arial, sans-serif; }}
+  table.t th, table.t td {{ padding:6px 8px; border-bottom:1px solid var(--line); text-align:right; white-space:nowrap; }}
+  table.t th:first-child, table.t td:first-child {{ text-align:left; }}
+  table.t thead th {{ color:var(--muted); font-weight:600; }}
+  footer {{ margin-top:48px; color:var(--muted); font:12px/1.6 Arial, sans-serif; border-top:1px solid var(--line); padding-top:12px; }}
+</style>
+</head>
+<body>
+<main>
+<h1>How many people will ride tomorrow? Forecasting daily bus ridership by route</h1>
+<p class="meta">Muhammad Owais &middot; Chicago Transit Authority open data, daily bus rides by route, {first} to {last} &middot; forecasts tested from {t0} to {last}</p>
+
+<p>Planners, depot managers and control rooms all work from an expected number of riders: how many operators to roster, how many spare buses to hold, where to add trips. This study tests how well tomorrow's and next week's bus rides can be forecast from the open daily counts, compares a few simple rules with a model, and says where the forecast can be trusted and where it cannot.</p>
+
+<h2>Six findings, and what to do about each</h2>
+{findings}
+
+<h2>Expected rides for the next seven days</h2>
+<img src="{week}" alt="Forecast of total daily bus rides for the next seven days with an 80 percent range">
+<div class="scroll">{plan}</div>
+<p class="note">Forecast with the calendar model from data up to {last}, rounded. The range in brackets is where 8 days in 10 fell in the backtest on ordinary days for the same route and number of days ahead; it is wider on holidays. Weather is not used here because it is not known a week ahead. Full table: <a href="forecast_planning_week.csv">forecast_planning_week.csv</a>.</p>
+
+<h2>How the methods compare: all routes together</h2>
+<div class="scroll">{methods}</div>
+<p class="note">Average absolute error over the 365 days of the test, in rides a day and as a percentage of actual rides (MAPE, the mean absolute percentage error). "Calendar + weather" uses the weather that actually happened, so it shows the most a perfect weather forecast could add.</p>
+<img src="{bt}" alt="Actual total daily rides against forecasts made seven days earlier">
+
+<h2>Route by route</h2>
+<img src="{routes_chart}" alt="Forecast error by route, best baseline against model">
+<div class="scroll">{routes}</div>
+<p class="note">Percentages are the average error as a share of actual rides (MAPE); the rides column is the average error in rides a day. Change on year before compares the average day in the test year with the twelve months before it. The best simple rule is chosen per route after the fact, which flatters the baselines.</p>
+
+<h2>Where the forecast is reliable and where it is not</h2>
+<img src="{seg}" alt="Forecast error by type of day">
+<div class="scroll">{segments}</div>
+<p class="note">All routes together, 7 days ahead. Some groups are small (see the Days column), so read their errors as indications rather than firm figures. Snow day: 2.5 cm of snowfall or more. Heavy rain day: 10 mm of rain or more.</p>
+<img src="{snow}" alt="Snowfall against daily rides compared with the recent normal">
+<p class="note">Each dot is one day. Normal is the median of the same weekday over the previous four weeks. Days with 2.5 cm of snow or more are in orange. The one at 11.8 cm is the Saturday after Thanksgiving, which the table above counts as a day after a holiday.</p>
+
+<h2>The ten largest misses</h2>
+<div class="scroll">{misses}</div>
+<p class="note">All routes together, forecast 7 days ahead with the calendar model. "Forecast vs actual" is the forecast minus actual rides as a percentage of actual rides; positive means the forecast was too high. Weather is from the Open-Meteo archive for central Chicago.</p>
+
+<h2>Ridership since 2017</h2>
+<img src="{hist}" alt="Monthly average daily bus rides by day type since 2017">
+<p class="note">The model learns only from 2022 onwards. The 2020 collapse and the 2021 recovery would teach it patterns that no longer hold.</p>
+
+<h2>Method</h2>
+<p>Each day of the last 12 months is treated as a forecast date. Using only the data available up to that day, each method forecasts rides 1 to 7 days ahead, and the forecast is compared with what happened. This is called a rolling-origin backtest; it imitates how a planner would have used the forecast in real time.</p>
+<p>The three simple rules (baselines) are: the same day last week; the average of the same weekday over the last four weeks; and the same weekday 52 weeks earlier. The model is gradient boosting, a method that combines many small decision trees. It does not forecast rides directly; it forecasts how far a day will sit above or below the recent normal for that weekday, using the day of the week, CTA's service day type, holidays, the time of year, how the last known day compared with its own normal, and how the same day compared with its neighbours a year earlier. One model is shared by the system total and the ten routes, and it is refitted at the start of every month on all data up to then. Every assumption is listed at the top of <code>src/config.py</code>.</p>
+
+<h2>Data quality checks</h2>
+<div class="scroll">{quality}</div>
+<p class="note">The flagged route-days are listed in <a href="outlier_route_days.csv">outlier_route_days.csv</a>. The file has {nrows} rows covering {nroutes} route codes.</p>
+
+<footer>
+Source: Chicago Transit Authority, "CTA - Ridership - Bus Routes - Daily Totals by Route", City of Chicago Data Portal (dataset jyb9-n7fm), used under the portal's terms of use. Weather: Open-Meteo historical weather API (CC BY 4.0). This is an independent analysis of public data and does not represent the CTA. Code and method: Python, pandas and scikit-learn. Generated {generated}.
+</footer>
+</main>
+</body>
+</html>

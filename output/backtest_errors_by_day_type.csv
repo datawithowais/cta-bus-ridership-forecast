@@ -1,0 +1,281 @@
+days_ahead,segment,method,days_system,mape_system_pct,mape_routes_pct
+1,Christmas to New Year period,Same day last week,10,17.1,17.0
+1,Christmas to New Year period,4-week weekday average,10,19.2,17.7
+1,Christmas to New Year period,Same weekday last year,10,11.8,14.8
+1,Christmas to New Year period,Calendar model,10,13.0,13.4
+1,Christmas to New Year period,Calendar + weather,10,10.6,9.4
+1,Day after a holiday,Same day last week,9,13.1,13.7
+1,Day after a holiday,4-week weekday average,9,12.5,13.0
+1,Day after a holiday,Same weekday last year,9,13.7,15.3
+1,Day after a holiday,Calendar model,9,9.2,10.6
+1,Day after a holiday,Calendar + weather,9,5.6,6.6
+1,Heavy rain day,Same day last week,39,11.6,11.8
+1,Heavy rain day,4-week weekday average,39,9.2,9.2
+1,Heavy rain day,Same weekday last year,39,7.0,9.8
+1,Heavy rain day,Calendar model,39,8.6,8.8
+1,Heavy rain day,Calendar + weather,39,5.9,6.6
+1,Holiday,Same day last week,14,67.2,55.0
+1,Holiday,4-week weekday average,14,66.4,52.3
+1,Holiday,Same weekday last year,14,34.9,29.6
+1,Holiday,Calendar model,14,8.4,11.3
+1,Holiday,Calendar + weather,14,9.5,10.8
+1,Ordinary Saturday,Same day last week,41,6.7,8.3
+1,Ordinary Saturday,4-week weekday average,41,6.1,6.9
+1,Ordinary Saturday,Same weekday last year,41,7.1,10.5
+1,Ordinary Saturday,Calendar model,41,4.4,5.7
+1,Ordinary Saturday,Calendar + weather,41,4.7,6.1
+1,Ordinary Sunday,Same day last week,40,8.5,9.9
+1,Ordinary Sunday,4-week weekday average,40,6.4,7.7
+1,Ordinary Sunday,Same weekday last year,40,8.3,11.9
+1,Ordinary Sunday,Calendar model,40,5.6,6.6
+1,Ordinary Sunday,Calendar + weather,40,4.4,5.9
+1,Ordinary weekday,Same day last week,205,7.6,8.1
+1,Ordinary weekday,4-week weekday average,205,6.6,6.9
+1,Ordinary weekday,Same weekday last year,205,5.9,10.1
+1,Ordinary weekday,Calendar model,205,4.6,5.3
+1,Ordinary weekday,Calendar + weather,205,4.4,5.1
+1,Snow day,Same day last week,7,14.4,15.6
+1,Snow day,4-week weekday average,7,9.5,9.9
+1,Snow day,Same weekday last year,7,8.0,11.6
+1,Snow day,Calendar model,7,13.2,14.3
+1,Snow day,Calendar + weather,7,14.9,14.6
+2,Christmas to New Year period,Same day last week,10,17.1,17.0
+2,Christmas to New Year period,4-week weekday average,10,19.2,17.7
+2,Christmas to New Year period,Same weekday last year,10,11.8,14.8
+2,Christmas to New Year period,Calendar model,10,15.6,14.0
+2,Christmas to New Year period,Calendar + weather,10,10.8,10.0
+2,Day after a holiday,Same day last week,9,13.1,13.7
+2,Day after a holiday,4-week weekday average,9,12.5,13.0
+2,Day after a holiday,Same weekday last year,9,13.7,15.3
+2,Day after a holiday,Calendar model,9,10.0,9.8
+2,Day after a holiday,Calendar + weather,9,6.5,7.2
+2,Heavy rain day,Same day last week,39,11.6,11.8
+2,Heavy rain day,4-week weekday average,39,9.2,9.2
+2,Heavy rain day,Same weekday last year,39,7.0,9.8
+2,Heavy rain day,Calendar model,39,8.4,9.0
+2,Heavy rain day,Calendar + weather,39,6.0,6.9
+2,Holiday,Same day last week,14,67.2,55.0
+2,Holiday,4-week weekday average,14,66.4,52.3
+2,Holiday,Same weekday last year,14,34.9,29.6
+2,Holiday,Calendar model,14,11.0,11.1
+2,Holiday,Calendar + weather,14,7.3,9.0
+2,Ordinary Saturday,Same day last week,41,6.7,8.3
+2,Ordinary Saturday,4-week weekday average,41,6.1,6.9
+2,Ordinary Saturday,Same weekday last year,41,7.1,10.5
+2,Ordinary Saturday,Calendar model,41,5.8,7.2
+2,Ordinary Saturday,Calendar + weather,41,5.1,6.7
+2,Ordinary Sunday,Same day last week,40,8.5,9.9
+2,Ordinary Sunday,4-week weekday average,40,6.4,7.7
+2,Ordinary Sunday,Same weekday last year,40,8.3,11.9
+2,Ordinary Sunday,Calendar model,40,5.7,7.0
+2,Ordinary Sunday,Calendar + weather,40,5.1,6.4
+2,Ordinary weekday,Same day last week,205,7.6,8.1
+2,Ordinary weekday,4-week weekday average,205,6.6,6.9
+2,Ordinary weekday,Same weekday last year,205,5.9,10.1
+2,Ordinary weekday,Calendar model,205,4.9,5.6
+2,Ordinary weekday,Calendar + weather,205,4.4,5.2
+2,Snow day,Same day last week,7,14.4,15.6
+2,Snow day,4-week weekday average,7,9.5,9.9
+2,Snow day,Same weekday last year,7,8.0,11.6
+2,Snow day,Calendar model,7,12.9,13.6
+2,Snow day,Calendar + weather,7,12.6,13.9
+3,Christmas to New Year period,Same day last week,10,17.1,17.0
+3,Christmas to New Year period,4-week weekday average,10,19.2,17.7
+3,Christmas to New Year period,Same weekday last year,10,11.8,14.8
+3,Christmas to New Year period,Calendar model,10,14.2,13.0
+3,Christmas to New Year period,Calendar + weather,10,10.3,9.8
+3,Day after a holiday,Same day last week,9,13.1,13.7
+3,Day after a holiday,4-week weekday average,9,12.5,13.0
+3,Day after a holiday,Same weekday last year,9,13.7,15.3
+3,Day after a holiday,Calendar model,9,11.1,11.0
+3,Day after a holiday,Calendar + weather,9,5.8,7.1
+3,Heavy rain day,Same day last week,39,11.6,11.8
+3,Heavy rain day,4-week weekday average,39,9.2,9.2
+3,Heavy rain day,Same weekday last year,39,7.0,9.8
+3,Heavy rain day,Calendar model,39,9.0,9.4
+3,Heavy rain day,Calendar + weather,39,6.0,7.0
+3,Holiday,Same day last week,14,67.2,55.0
+3,Holiday,4-week weekday average,14,66.4,52.3
+3,Holiday,Same weekday last year,14,34.9,29.6
+3,Holiday,Calendar model,14,10.1,10.7
+3,Holiday,Calendar + weather,14,9.0,9.9
+3,Ordinary Saturday,Same day last week,41,6.7,8.3
+3,Ordinary Saturday,4-week weekday average,41,6.1,6.9
+3,Ordinary Saturday,Same weekday last year,41,7.1,10.5
+3,Ordinary Saturday,Calendar model,41,5.6,6.8
+3,Ordinary Saturday,Calendar + weather,41,4.9,6.3
+3,Ordinary Sunday,Same day last week,40,8.5,9.9
+3,Ordinary Sunday,4-week weekday average,40,6.4,7.7
+3,Ordinary Sunday,Same weekday last year,40,8.3,11.9
+3,Ordinary Sunday,Calendar model,40,5.7,7.2
+3,Ordinary Sunday,Calendar + weather,40,5.3,6.6
+3,Ordinary weekday,Same day last week,205,7.6,8.1
+3,Ordinary weekday,4-week weekday average,205,6.6,6.9
+3,Ordinary weekday,Same weekday last year,205,5.9,10.1
+3,Ordinary weekday,Calendar model,205,4.9,5.5
+3,Ordinary weekday,Calendar + weather,205,4.4,5.2
+3,Snow day,Same day last week,7,14.4,15.6
+3,Snow day,4-week weekday average,7,9.5,9.9
+3,Snow day,Same weekday last year,7,8.0,11.6
+3,Snow day,Calendar model,7,13.3,15.1
+3,Snow day,Calendar + weather,7,13.7,15.0
+4,Christmas to New Year period,Same day last week,10,17.1,17.0
+4,Christmas to New Year period,4-week weekday average,10,19.2,17.7
+4,Christmas to New Year period,Same weekday last year,10,11.8,14.8
+4,Christmas to New Year period,Calendar model,10,15.4,13.1
+4,Christmas to New Year period,Calendar + weather,10,8.5,8.9
+4,Day after a holiday,Same day last week,9,13.1,13.7
+4,Day after a holiday,4-week weekday average,9,12.5,13.0
+4,Day after a holiday,Same weekday last year,9,13.7,15.3
+4,Day after a holiday,Calendar model,9,9.2,10.4
+4,Day after a holiday,Calendar + weather,9,7.4,8.0
+4,Heavy rain day,Same day last week,39,11.6,11.8
+4,Heavy rain day,4-week weekday average,39,9.2,9.2
+4,Heavy rain day,Same weekday last year,39,7.0,9.8
+4,Heavy rain day,Calendar model,39,8.7,9.1
+4,Heavy rain day,Calendar + weather,39,6.1,7.0
+4,Holiday,Same day last week,14,67.2,55.0
+4,Holiday,4-week weekday average,14,66.4,52.3
+4,Holiday,Same weekday last year,14,34.9,29.6
+4,Holiday,Calendar model,14,10.2,11.3
+4,Holiday,Calendar + weather,14,7.5,10.1
+4,Ordinary Saturday,Same day last week,41,6.7,8.3
+4,Ordinary Saturday,4-week weekday average,41,6.1,6.9
+4,Ordinary Saturday,Same weekday last year,41,7.1,10.5
+4,Ordinary Saturday,Calendar model,41,5.3,6.9
+4,Ordinary Saturday,Calendar + weather,41,4.4,6.2
+4,Ordinary Sunday,Same day last week,40,8.5,9.9
+4,Ordinary Sunday,4-week weekday average,40,6.4,7.7
+4,Ordinary Sunday,Same weekday last year,40,8.3,11.9
+4,Ordinary Sunday,Calendar model,40,5.8,7.2
+4,Ordinary Sunday,Calendar + weather,40,5.4,6.7
+4,Ordinary weekday,Same day last week,205,7.6,8.1
+4,Ordinary weekday,4-week weekday average,205,6.6,6.9
+4,Ordinary weekday,Same weekday last year,205,5.9,10.1
+4,Ordinary weekday,Calendar model,205,4.9,5.5
+4,Ordinary weekday,Calendar + weather,205,4.3,5.2
+4,Snow day,Same day last week,7,14.4,15.6
+4,Snow day,4-week weekday average,7,9.5,9.9
+4,Snow day,Same weekday last year,7,8.0,11.6
+4,Snow day,Calendar model,7,15.1,14.8
+4,Snow day,Calendar + weather,7,15.4,15.9
+5,Christmas to New Year period,Same day last week,10,17.1,17.0
+5,Christmas to New Year period,4-week weekday average,10,19.2,17.7
+5,Christmas to New Year period,Same weekday last year,10,11.8,14.8
+5,Christmas to New Year period,Calendar model,10,14.1,12.0
+5,Christmas to New Year period,Calendar + weather,10,9.1,9.4
+5,Day after a holiday,Same day last week,9,13.1,13.7
+5,Day after a holiday,4-week weekday average,9,12.5,13.0
+5,Day after a holiday,Same weekday last year,9,13.7,15.3
+5,Day after a holiday,Calendar model,9,9.4,10.1
+5,Day after a holiday,Calendar + weather,9,6.7,7.7
+5,Heavy rain day,Same day last week,39,11.6,11.8
+5,Heavy rain day,4-week weekday average,39,9.2,9.2
+5,Heavy rain day,Same weekday last year,39,7.0,9.8
+5,Heavy rain day,Calendar model,39,8.7,9.0
+5,Heavy rain day,Calendar + weather,39,6.2,7.0
+5,Holiday,Same day last week,14,67.2,55.0
+5,Holiday,4-week weekday average,14,66.4,52.3
+5,Holiday,Same weekday last year,14,34.9,29.6
+5,Holiday,Calendar model,14,10.6,12.1
+5,Holiday,Calendar + weather,14,8.2,10.3
+5,Ordinary Saturday,Same day last week,41,6.7,8.3
+5,Ordinary Saturday,4-week weekday average,41,6.1,6.9
+5,Ordinary Saturday,Same weekday last year,41,7.1,10.5
+5,Ordinary Saturday,Calendar model,41,5.1,6.7
+5,Ordinary Saturday,Calendar + weather,41,4.3,6.1
+5,Ordinary Sunday,Same day last week,40,8.5,9.9
+5,Ordinary Sunday,4-week weekday average,40,6.4,7.7
+5,Ordinary Sunday,Same weekday last year,40,8.3,11.9
+5,Ordinary Sunday,Calendar model,40,6.0,7.3
+5,Ordinary Sunday,Calendar + weather,40,5.2,6.5
+5,Ordinary weekday,Same day last week,205,7.6,8.1
+5,Ordinary weekday,4-week weekday average,205,6.6,6.9
+5,Ordinary weekday,Same weekday last year,205,5.9,10.1
+5,Ordinary weekday,Calendar model,205,5.1,5.7
+5,Ordinary weekday,Calendar + weather,205,4.2,5.1
+5,Snow day,Same day last week,7,14.4,15.6
+5,Snow day,4-week weekday average,7,9.5,9.9
+5,Snow day,Same weekday last year,7,8.0,11.6
+5,Snow day,Calendar model,7,13.5,14.2
+5,Snow day,Calendar + weather,7,13.8,15.1
+6,Christmas to New Year period,Same day last week,10,17.1,17.0
+6,Christmas to New Year period,4-week weekday average,10,19.2,17.7
+6,Christmas to New Year period,Same weekday last year,10,11.8,14.8
+6,Christmas to New Year period,Calendar model,10,14.6,12.8
+6,Christmas to New Year period,Calendar + weather,10,10.0,10.1
+6,Day after a holiday,Same day last week,9,13.1,13.7
+6,Day after a holiday,4-week weekday average,9,12.5,13.0
+6,Day after a holiday,Same weekday last year,9,13.7,15.3
+6,Day after a holiday,Calendar model,9,9.9,10.7
+6,Day after a holiday,Calendar + weather,9,6.6,7.6
+6,Heavy rain day,Same day last week,39,11.6,11.8
+6,Heavy rain day,4-week weekday average,39,9.2,9.2
+6,Heavy rain day,Same weekday last year,39,7.0,9.8
+6,Heavy rain day,Calendar model,39,8.7,9.2
+6,Heavy rain day,Calendar + weather,39,6.2,7.0
+6,Holiday,Same day last week,14,67.2,55.0
+6,Holiday,4-week weekday average,14,66.4,52.3
+6,Holiday,Same weekday last year,14,34.9,29.6
+6,Holiday,Calendar model,14,10.8,12.0
+6,Holiday,Calendar + weather,14,7.9,9.5
+6,Ordinary Saturday,Same day last week,41,6.7,8.3
+6,Ordinary Saturday,4-week weekday average,41,6.1,6.9
+6,Ordinary Saturday,Same weekday last year,41,7.1,10.5
+6,Ordinary Saturday,Calendar model,41,5.2,6.7
+6,Ordinary Saturday,Calendar + weather,41,4.2,6.1
+6,Ordinary Sunday,Same day last week,40,8.5,9.9
+6,Ordinary Sunday,4-week weekday average,40,6.4,7.7
+6,Ordinary Sunday,Same weekday last year,40,8.3,11.9
+6,Ordinary Sunday,Calendar model,40,6.1,7.5
+6,Ordinary Sunday,Calendar + weather,40,5.4,6.5
+6,Ordinary weekday,Same day last week,205,7.6,8.1
+6,Ordinary weekday,4-week weekday average,205,6.6,6.9
+6,Ordinary weekday,Same weekday last year,205,5.9,10.1
+6,Ordinary weekday,Calendar model,205,5.0,5.6
+6,Ordinary weekday,Calendar + weather,205,4.5,5.2
+6,Snow day,Same day last week,7,14.4,15.6
+6,Snow day,4-week weekday average,7,9.5,9.9
+6,Snow day,Same weekday last year,7,8.0,11.6
+6,Snow day,Calendar model,7,11.5,13.1
+6,Snow day,Calendar + weather,7,11.7,13.0
+7,Christmas to New Year period,Same day last week,10,17.1,17.0
+7,Christmas to New Year period,4-week weekday average,10,19.2,17.7
+7,Christmas to New Year period,Same weekday last year,10,11.8,14.8
+7,Christmas to New Year period,Calendar model,10,15.2,14.4
+7,Christmas to New Year period,Calendar + weather,10,10.8,9.8
+7,Day after a holiday,Same day last week,9,13.1,13.7
+7,Day after a holiday,4-week weekday average,9,12.5,13.0
+7,Day after a holiday,Same weekday last year,9,13.7,15.3
+7,Day after a holiday,Calendar model,9,9.6,10.6
+7,Day after a holiday,Calendar + weather,9,6.8,7.3
+7,Heavy rain day,Same day last week,39,11.6,11.8
+7,Heavy rain day,4-week weekday average,39,9.2,9.2
+7,Heavy rain day,Same weekday last year,39,7.0,9.8
+7,Heavy rain day,Calendar model,39,8.8,9.3
+7,Heavy rain day,Calendar + weather,39,5.6,6.7
+7,Holiday,Same day last week,14,67.2,55.0
+7,Holiday,4-week weekday average,14,66.4,52.3
+7,Holiday,Same weekday last year,14,34.9,29.6
+7,Holiday,Calendar model,14,10.3,11.0
+7,Holiday,Calendar + weather,14,7.6,9.9
+7,Ordinary Saturday,Same day last week,41,6.7,8.3
+7,Ordinary Saturday,4-week weekday average,41,6.1,6.9
+7,Ordinary Saturday,Same weekday last year,41,7.1,10.5
+7,Ordinary Saturday,Calendar model,41,5.4,6.8
+7,Ordinary Saturday,Calendar + weather,41,4.4,6.2
+7,Ordinary Sunday,Same day last week,40,8.5,9.9
+7,Ordinary Sunday,4-week weekday average,40,6.4,7.7
+7,Ordinary Sunday,Same weekday last year,40,8.3,11.9
+7,Ordinary Sunday,Calendar model,40,5.8,7.5
+7,Ordinary Sunday,Calendar + weather,40,5.4,6.9
+7,Ordinary weekday,Same day last week,205,7.6,8.1
+7,Ordinary weekday,4-week weekday average,205,6.6,6.9
+7,Ordinary weekday,Same weekday last year,205,5.9,10.1
+7,Ordinary weekday,Calendar model,205,5.1,5.7
+7,Ordinary weekday,Calendar + weather,205,4.3,5.1
+7,Snow day,Same day last week,7,14.4,15.6
+7,Snow day,4-week weekday average,7,9.5,9.9
+7,Snow day,Same weekday last year,7,8.0,11.6
+7,Snow day,Calendar model,7,12.3,13.1
+7,Snow day,Calendar + weather,7,12.1,13.5

@@ -1,0 +1,18 @@
+check,result,comment
+Rows in file,"1,127,637","188 route codes, 01 Jan 2001 to 30 Sep 2026"
+Duplicate route-days,0,none
+Calendar days with no data at all,0,none
+Negative or zero rides,0 / 36,the 36 zero-ride rows are dropped
+Day type against calendar,0 rows,"W on a weekend or A on a non-Saturday; 150 weekdays run as Sunday/holiday service, 0 of them not in the holiday list"
+2020 pandemic break,32% of 2019,"weekday system rides Apr-Jun 2020 averaged 239,478 against 755,990 in 2019"
+Weekday rides 2021 vs 2019,48%,"average weekday 363,222"
+Weekday rides 2022 vs 2019,58%,"average weekday 441,524"
+Weekday rides 2023 vs 2019,67%,"average weekday 503,679"
+Weekday rides 2024 vs 2019,74%,"average weekday 560,423"
+Weekday rides 2025 vs 2019,82%,"average weekday 618,378"
+Weekday rides 2026 (to September) vs 2019,84%,"average weekday 633,183"
+Routes starting after Jan 2022,5,"10 (May 2022), 130 (Feb 2022), 643 (Jul 2023), N5 (Jan 2025), X4 (Aug 2022)"
+Routes ending before the last month,3,"5 (Jul 2025), 643 (Dec 2023), X98 (Mar 2023)"
+Non-standard route codes since 2022,1,"1001; outside the normal route numbering, probably temporary or shuttle service; counted in the system total only"
+Outlier route-days since 2022,"2,209","rides below 40% or above 250% of the route's median for the same day type and month; kept and listed, as they may be disruptions, detours or counting faults; 610 of them on code 1001"
+Weather days,"2,830",0 days with a missing value

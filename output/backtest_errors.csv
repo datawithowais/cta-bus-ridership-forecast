@@ -1,0 +1,386 @@
+series,days_ahead,method,days,mean_abs_error_rides,mape_pct
+All routes,1,Same day last week,365,50149,10.9
+All routes,1,4-week weekday average,365,44213,9.7
+All routes,1,Same weekday last year,365,38547,7.9
+All routes,1,Calendar model,365,28180,5.8
+All routes,1,Calendar + weather,365,25497,5.2
+9,1,Same day last week,365,1620,10.7
+9,1,4-week weekday average,365,1346,9.0
+9,1,Same weekday last year,365,1666,9.9
+9,1,Calendar model,365,992,6.4
+9,1,Calendar + weather,365,888,5.6
+53,1,Same day last week,365,1550,10.8
+53,1,4-week weekday average,365,1337,9.5
+53,1,Same weekday last year,365,2967,18.9
+53,1,Calendar model,365,914,6.2
+53,1,Calendar + weather,365,825,5.6
+79,1,Same day last week,365,1542,10.6
+79,1,4-week weekday average,365,1322,9.2
+79,1,Same weekday last year,365,1518,10.0
+79,1,Calendar model,365,1018,6.8
+79,1,Calendar + weather,365,933,6.2
+66,1,Same day last week,365,1231,9.6
+66,1,4-week weekday average,365,1095,8.4
+66,1,Same weekday last year,365,1797,12.4
+66,1,Calendar model,365,816,5.9
+66,1,Calendar + weather,365,776,5.5
+8,1,Same day last week,365,1455,12.7
+8,1,4-week weekday average,365,1419,12.1
+8,1,Same weekday last year,365,1220,9.6
+8,1,Calendar model,365,908,7.2
+8,1,Calendar + weather,365,872,6.9
+3,1,Same day last week,365,1554,12.6
+3,1,4-week weekday average,365,1275,10.4
+3,1,Same weekday last year,365,1321,10.2
+3,1,Calendar model,365,986,7.9
+3,1,Calendar + weather,365,896,7.1
+4,1,Same day last week,365,1361,11.2
+4,1,4-week weekday average,365,1135,9.5
+4,1,Same weekday last year,365,1893,14.3
+4,1,Calendar model,365,942,7.7
+4,1,Calendar + weather,365,836,6.8
+77,1,Same day last week,365,1157,10.7
+77,1,4-week weekday average,365,1006,9.3
+77,1,Same weekday last year,365,1110,9.3
+77,1,Calendar model,365,669,5.6
+77,1,Calendar + weather,365,625,5.2
+49,1,Same day last week,365,1203,10.4
+49,1,4-week weekday average,365,1031,8.9
+49,1,Same weekday last year,365,1281,10.0
+49,1,Calendar model,365,776,6.5
+49,1,Calendar + weather,365,683,5.6
+22,1,Same day last week,365,1187,10.8
+22,1,4-week weekday average,365,963,8.9
+22,1,Same weekday last year,365,1091,8.8
+22,1,Calendar model,365,743,6.2
+22,1,Calendar + weather,365,703,5.8
+All routes,2,Same day last week,365,50149,10.9
+All routes,2,4-week weekday average,365,44213,9.7
+All routes,2,Same weekday last year,365,38547,7.9
+All routes,2,Calendar model,365,30393,6.3
+All routes,2,Calendar + weather,365,25920,5.2
+9,2,Same day last week,365,1620,10.7
+9,2,4-week weekday average,365,1346,9.0
+9,2,Same weekday last year,365,1666,9.9
+9,2,Calendar model,365,1055,6.8
+9,2,Calendar + weather,365,934,5.9
+53,2,Same day last week,365,1550,10.8
+53,2,4-week weekday average,365,1337,9.5
+53,2,Same weekday last year,365,2967,18.9
+53,2,Calendar model,365,985,6.7
+53,2,Calendar + weather,365,873,5.9
+79,2,Same day last week,365,1542,10.6
+79,2,4-week weekday average,365,1322,9.2
+79,2,Same weekday last year,365,1518,10.0
+79,2,Calendar model,365,1084,7.4
+79,2,Calendar + weather,365,967,6.4
+66,2,Same day last week,365,1231,9.6
+66,2,4-week weekday average,365,1095,8.4
+66,2,Same weekday last year,365,1797,12.4
+66,2,Calendar model,365,848,6.1
+66,2,Calendar + weather,365,777,5.5
+8,2,Same day last week,365,1455,12.7
+8,2,4-week weekday average,365,1419,12.1
+8,2,Same weekday last year,365,1220,9.6
+8,2,Calendar model,365,945,7.6
+8,2,Calendar + weather,365,874,7.0
+3,2,Same day last week,365,1554,12.6
+3,2,4-week weekday average,365,1275,10.4
+3,2,Same weekday last year,365,1321,10.2
+3,2,Calendar model,365,1046,8.4
+3,2,Calendar + weather,365,933,7.3
+4,2,Same day last week,365,1361,11.2
+4,2,4-week weekday average,365,1135,9.5
+4,2,Same weekday last year,365,1893,14.3
+4,2,Calendar model,365,968,7.9
+4,2,Calendar + weather,365,827,6.7
+77,2,Same day last week,365,1157,10.7
+77,2,4-week weekday average,365,1006,9.3
+77,2,Same weekday last year,365,1110,9.3
+77,2,Calendar model,365,694,5.8
+77,2,Calendar + weather,365,641,5.3
+49,2,Same day last week,365,1203,10.4
+49,2,4-week weekday average,365,1031,8.9
+49,2,Same weekday last year,365,1281,10.0
+49,2,Calendar model,365,821,6.8
+49,2,Calendar + weather,365,731,6.0
+22,2,Same day last week,365,1187,10.8
+22,2,4-week weekday average,365,963,8.9
+22,2,Same weekday last year,365,1091,8.8
+22,2,Calendar model,365,730,6.1
+22,2,Calendar + weather,365,701,5.8
+All routes,3,Same day last week,365,50149,10.9
+All routes,3,4-week weekday average,365,44213,9.7
+All routes,3,Same weekday last year,365,38547,7.9
+All routes,3,Calendar model,365,30410,6.3
+All routes,3,Calendar + weather,365,26068,5.3
+9,3,Same day last week,365,1620,10.7
+9,3,4-week weekday average,365,1346,9.0
+9,3,Same weekday last year,365,1666,9.9
+9,3,Calendar model,365,1047,6.8
+9,3,Calendar + weather,365,935,5.9
+53,3,Same day last week,365,1550,10.8
+53,3,4-week weekday average,365,1337,9.5
+53,3,Same weekday last year,365,2967,18.9
+53,3,Calendar model,365,981,6.8
+53,3,Calendar + weather,365,876,6.0
+79,3,Same day last week,365,1542,10.6
+79,3,4-week weekday average,365,1322,9.2
+79,3,Same weekday last year,365,1518,10.0
+79,3,Calendar model,365,1071,7.3
+79,3,Calendar + weather,365,960,6.4
+66,3,Same day last week,365,1231,9.6
+66,3,4-week weekday average,365,1095,8.4
+66,3,Same weekday last year,365,1797,12.4
+66,3,Calendar model,365,832,6.0
+66,3,Calendar + weather,365,772,5.5
+8,3,Same day last week,365,1455,12.7
+8,3,4-week weekday average,365,1419,12.1
+8,3,Same weekday last year,365,1220,9.6
+8,3,Calendar model,365,948,7.6
+8,3,Calendar + weather,365,873,6.9
+3,3,Same day last week,365,1554,12.6
+3,3,4-week weekday average,365,1275,10.4
+3,3,Same weekday last year,365,1321,10.2
+3,3,Calendar model,365,1037,8.3
+3,3,Calendar + weather,365,945,7.4
+4,3,Same day last week,365,1361,11.2
+4,3,4-week weekday average,365,1135,9.5
+4,3,Same weekday last year,365,1893,14.3
+4,3,Calendar model,365,965,8.0
+4,3,Calendar + weather,365,827,6.7
+77,3,Same day last week,365,1157,10.7
+77,3,4-week weekday average,365,1006,9.3
+77,3,Same weekday last year,365,1110,9.3
+77,3,Calendar model,365,701,5.9
+77,3,Calendar + weather,365,629,5.3
+49,3,Same day last week,365,1203,10.4
+49,3,4-week weekday average,365,1031,8.9
+49,3,Same weekday last year,365,1281,10.0
+49,3,Calendar model,365,808,6.7
+49,3,Calendar + weather,365,729,6.0
+22,3,Same day last week,365,1187,10.8
+22,3,4-week weekday average,365,963,8.9
+22,3,Same weekday last year,365,1091,8.8
+22,3,Calendar model,365,742,6.2
+22,3,Calendar + weather,365,708,5.9
+All routes,4,Same day last week,365,50149,10.9
+All routes,4,4-week weekday average,365,44213,9.7
+All routes,4,Same weekday last year,365,38547,7.9
+All routes,4,Calendar model,365,30084,6.2
+All routes,4,Calendar + weather,365,25458,5.1
+9,4,Same day last week,365,1620,10.7
+9,4,4-week weekday average,365,1346,9.0
+9,4,Same weekday last year,365,1666,9.9
+9,4,Calendar model,365,1080,7.0
+9,4,Calendar + weather,365,939,5.9
+53,4,Same day last week,365,1550,10.8
+53,4,4-week weekday average,365,1337,9.5
+53,4,Same weekday last year,365,2967,18.9
+53,4,Calendar model,365,989,6.8
+53,4,Calendar + weather,365,883,5.9
+79,4,Same day last week,365,1542,10.6
+79,4,4-week weekday average,365,1322,9.2
+79,4,Same weekday last year,365,1518,10.0
+79,4,Calendar model,365,1079,7.4
+79,4,Calendar + weather,365,988,6.6
+66,4,Same day last week,365,1231,9.6
+66,4,4-week weekday average,365,1095,8.4
+66,4,Same weekday last year,365,1797,12.4
+66,4,Calendar model,365,821,5.9
+66,4,Calendar + weather,365,788,5.6
+8,4,Same day last week,365,1455,12.7
+8,4,4-week weekday average,365,1419,12.1
+8,4,Same weekday last year,365,1220,9.6
+8,4,Calendar model,365,914,7.4
+8,4,Calendar + weather,365,870,6.9
+3,4,Same day last week,365,1554,12.6
+3,4,4-week weekday average,365,1275,10.4
+3,4,Same weekday last year,365,1321,10.2
+3,4,Calendar model,365,1065,8.5
+3,4,Calendar + weather,365,960,7.5
+4,4,Same day last week,365,1361,11.2
+4,4,4-week weekday average,365,1135,9.5
+4,4,Same weekday last year,365,1893,14.3
+4,4,Calendar model,365,944,7.8
+4,4,Calendar + weather,365,819,6.6
+77,4,Same day last week,365,1157,10.7
+77,4,4-week weekday average,365,1006,9.3
+77,4,Same weekday last year,365,1110,9.3
+77,4,Calendar model,365,683,5.7
+77,4,Calendar + weather,365,635,5.2
+49,4,Same day last week,365,1203,10.4
+49,4,4-week weekday average,365,1031,8.9
+49,4,Same weekday last year,365,1281,10.0
+49,4,Calendar model,365,799,6.7
+49,4,Calendar + weather,365,733,6.0
+22,4,Same day last week,365,1187,10.8
+22,4,4-week weekday average,365,963,8.9
+22,4,Same weekday last year,365,1091,8.8
+22,4,Calendar model,365,726,6.1
+22,4,Calendar + weather,365,719,5.9
+All routes,5,Same day last week,365,50149,10.9
+All routes,5,4-week weekday average,365,44213,9.7
+All routes,5,Same weekday last year,365,38547,7.9
+All routes,5,Calendar model,365,30597,6.3
+All routes,5,Calendar + weather,365,25149,5.1
+9,5,Same day last week,365,1620,10.7
+9,5,4-week weekday average,365,1346,9.0
+9,5,Same weekday last year,365,1666,9.9
+9,5,Calendar model,365,1093,7.1
+9,5,Calendar + weather,365,927,5.9
+53,5,Same day last week,365,1550,10.8
+53,5,4-week weekday average,365,1337,9.5
+53,5,Same weekday last year,365,2967,18.9
+53,5,Calendar model,365,997,6.8
+53,5,Calendar + weather,365,875,5.9
+79,5,Same day last week,365,1542,10.6
+79,5,4-week weekday average,365,1322,9.2
+79,5,Same weekday last year,365,1518,10.0
+79,5,Calendar model,365,1090,7.5
+79,5,Calendar + weather,365,965,6.4
+66,5,Same day last week,365,1231,9.6
+66,5,4-week weekday average,365,1095,8.4
+66,5,Same weekday last year,365,1797,12.4
+66,5,Calendar model,365,838,6.1
+66,5,Calendar + weather,365,772,5.5
+8,5,Same day last week,365,1455,12.7
+8,5,4-week weekday average,365,1419,12.1
+8,5,Same weekday last year,365,1220,9.6
+8,5,Calendar model,365,946,7.6
+8,5,Calendar + weather,365,856,6.8
+3,5,Same day last week,365,1554,12.6
+3,5,4-week weekday average,365,1275,10.4
+3,5,Same weekday last year,365,1321,10.2
+3,5,Calendar model,365,1076,8.6
+3,5,Calendar + weather,365,948,7.4
+4,5,Same day last week,365,1361,11.2
+4,5,4-week weekday average,365,1135,9.5
+4,5,Same weekday last year,365,1893,14.3
+4,5,Calendar model,365,976,8.1
+4,5,Calendar + weather,365,816,6.6
+77,5,Same day last week,365,1157,10.7
+77,5,4-week weekday average,365,1006,9.3
+77,5,Same weekday last year,365,1110,9.3
+77,5,Calendar model,365,694,5.8
+77,5,Calendar + weather,365,613,5.1
+49,5,Same day last week,365,1203,10.4
+49,5,4-week weekday average,365,1031,8.9
+49,5,Same weekday last year,365,1281,10.0
+49,5,Calendar model,365,814,6.8
+49,5,Calendar + weather,365,719,5.9
+22,5,Same day last week,365,1187,10.8
+22,5,4-week weekday average,365,963,8.9
+22,5,Same weekday last year,365,1091,8.8
+22,5,Calendar model,365,725,6.1
+22,5,Calendar + weather,365,701,5.9
+All routes,6,Same day last week,365,50149,10.9
+All routes,6,4-week weekday average,365,44213,9.7
+All routes,6,Same weekday last year,365,38547,7.9
+All routes,6,Calendar model,365,30282,6.3
+All routes,6,Calendar + weather,365,25905,5.2
+9,6,Same day last week,365,1620,10.7
+9,6,4-week weekday average,365,1346,9.0
+9,6,Same weekday last year,365,1666,9.9
+9,6,Calendar model,365,1108,7.2
+9,6,Calendar + weather,365,929,5.8
+53,6,Same day last week,365,1550,10.8
+53,6,4-week weekday average,365,1337,9.5
+53,6,Same weekday last year,365,2967,18.9
+53,6,Calendar model,365,1002,6.8
+53,6,Calendar + weather,365,871,5.9
+79,6,Same day last week,365,1542,10.6
+79,6,4-week weekday average,365,1322,9.2
+79,6,Same weekday last year,365,1518,10.0
+79,6,Calendar model,365,1079,7.4
+79,6,Calendar + weather,365,958,6.3
+66,6,Same day last week,365,1231,9.6
+66,6,4-week weekday average,365,1095,8.4
+66,6,Same weekday last year,365,1797,12.4
+66,6,Calendar model,365,833,6.1
+66,6,Calendar + weather,365,776,5.5
+8,6,Same day last week,365,1455,12.7
+8,6,4-week weekday average,365,1419,12.1
+8,6,Same weekday last year,365,1220,9.6
+8,6,Calendar model,365,945,7.6
+8,6,Calendar + weather,365,871,6.9
+3,6,Same day last week,365,1554,12.6
+3,6,4-week weekday average,365,1275,10.4
+3,6,Same weekday last year,365,1321,10.2
+3,6,Calendar model,365,1088,8.7
+3,6,Calendar + weather,365,947,7.4
+4,6,Same day last week,365,1361,11.2
+4,6,4-week weekday average,365,1135,9.5
+4,6,Same weekday last year,365,1893,14.3
+4,6,Calendar model,365,982,8.1
+4,6,Calendar + weather,365,830,6.7
+77,6,Same day last week,365,1157,10.7
+77,6,4-week weekday average,365,1006,9.3
+77,6,Same weekday last year,365,1110,9.3
+77,6,Calendar model,365,691,5.8
+77,6,Calendar + weather,365,634,5.2
+49,6,Same day last week,365,1203,10.4
+49,6,4-week weekday average,365,1031,8.9
+49,6,Same weekday last year,365,1281,10.0
+49,6,Calendar model,365,804,6.7
+49,6,Calendar + weather,365,719,5.8
+22,6,Same day last week,365,1187,10.8
+22,6,4-week weekday average,365,963,8.9
+22,6,Same weekday last year,365,1091,8.8
+22,6,Calendar model,365,727,6.1
+22,6,Calendar + weather,365,722,6.0
+All routes,7,Same day last week,365,50149,10.9
+All routes,7,4-week weekday average,365,44213,9.7
+All routes,7,Same weekday last year,365,38547,7.9
+All routes,7,Calendar model,365,30533,6.3
+All routes,7,Calendar + weather,365,24950,5.1
+9,7,Same day last week,365,1620,10.7
+9,7,4-week weekday average,365,1346,9.0
+9,7,Same weekday last year,365,1666,9.9
+9,7,Calendar model,365,1127,7.2
+9,7,Calendar + weather,365,933,5.9
+53,7,Same day last week,365,1550,10.8
+53,7,4-week weekday average,365,1337,9.5
+53,7,Same weekday last year,365,2967,18.9
+53,7,Calendar model,365,1036,7.1
+53,7,Calendar + weather,365,869,5.9
+79,7,Same day last week,365,1542,10.6
+79,7,4-week weekday average,365,1322,9.2
+79,7,Same weekday last year,365,1518,10.0
+79,7,Calendar model,365,1099,7.5
+79,7,Calendar + weather,365,947,6.3
+66,7,Same day last week,365,1231,9.6
+66,7,4-week weekday average,365,1095,8.4
+66,7,Same weekday last year,365,1797,12.4
+66,7,Calendar model,365,855,6.2
+66,7,Calendar + weather,365,777,5.5
+8,7,Same day last week,365,1455,12.7
+8,7,4-week weekday average,365,1419,12.1
+8,7,Same weekday last year,365,1220,9.6
+8,7,Calendar model,365,943,7.6
+8,7,Calendar + weather,365,856,6.8
+3,7,Same day last week,365,1554,12.6
+3,7,4-week weekday average,365,1275,10.4
+3,7,Same weekday last year,365,1321,10.2
+3,7,Calendar model,365,1105,8.9
+3,7,Calendar + weather,365,943,7.4
+4,7,Same day last week,365,1361,11.2
+4,7,4-week weekday average,365,1135,9.5
+4,7,Same weekday last year,365,1893,14.3
+4,7,Calendar model,365,965,8.0
+4,7,Calendar + weather,365,818,6.6
+77,7,Same day last week,365,1157,10.7
+77,7,4-week weekday average,365,1006,9.3
+77,7,Same weekday last year,365,1110,9.3
+77,7,Calendar model,365,685,5.7
+77,7,Calendar + weather,365,613,5.1
+49,7,Same day last week,365,1203,10.4
+49,7,4-week weekday average,365,1031,8.9
+49,7,Same weekday last year,365,1281,10.0
+49,7,Calendar model,365,840,7.0
+49,7,Calendar + weather,365,724,5.9
+22,7,Same day last week,365,1187,10.8
+22,7,4-week weekday average,365,963,8.9
+22,7,Same weekday last year,365,1091,8.8
+22,7,Calendar model,365,737,6.2
+22,7,Calendar + weather,365,703,5.8
